@@ -1,25 +1,37 @@
+# Prerequisites
+*.d
+
 # Compiled Object files
-*.o
-*.obj
 *.slo
 *.lo
+*.o
+*.obj
 
 # Precompiled Headers
 *.gch
 *.pch
 
-# Linker / Debugger
+# Linker files
 *.ilk
+
+# Debugger Files
 *.pdb
 
-# Libraries
+# Compiled Dynamic libraries
 *.so
 *.dylib
 *.dll
-*.lib
-*.a
-*.la
+*.so.*
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
 *.lai
+*.la
+*.a
+*.lib
 
 # Executables
 *.exe
@@ -31,15 +43,30 @@ build/
 Build/
 build-*/
 
-# CMake
+# CMake generated files
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
+install_manifest.txt
+compile_commands.json
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+
+# vcpkg
+vcpkg_installed/
+
+# debug information files
+*.dwo
+
+# test output & cache
+Testing/
+.cache/
 
 # Runtime output
 logs/
 screenshot_*.bmp
-*.log
-*.tmp
-*.bak
