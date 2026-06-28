@@ -1,0 +1,45 @@
+# Compiled Object files
+*.o
+*.obj
+*.slo
+*.lo
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker / Debugger
+*.ilk
+*.pdb
+
+# Libraries
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.la
+*.lai
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+Build/
+build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Runtime output
+logs/
+screenshot_*.bmp
+*.log
+*.tmp
+*.bak
